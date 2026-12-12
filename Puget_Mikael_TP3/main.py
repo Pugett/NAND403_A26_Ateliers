@@ -8,3 +8,4 @@ def main():
     ui.show_random_anim()                                           # FUNCTON FOR UI
 
 main()
+# correction
