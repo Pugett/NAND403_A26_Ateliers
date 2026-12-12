@@ -59,3 +59,4 @@ def generate_random_animation(parameters):
         print(f"Keyframes created at: {frames}")
 
         cmds.undoInfo(closeChunk=True)                                                              # CLOSES CHUNCK FOR CTRL+Z
+# correction
